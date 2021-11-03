@@ -49,7 +49,7 @@ Logged-in user:
     * I can view all of my created Game-Shelves.
       * So that I can see and interact with my Game-Shelves.
 
-### Create And Remove Game-Shelf (Remove shelf not implmented)
+### Create And Remove Game-Shelf (Remove shelf not implemented)
 
 * As a logged in user, I want to be able to post a new Game-Shelf.
   * When I'm on the `/game-shelves/:id` page:
