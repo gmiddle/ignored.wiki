@@ -44,27 +44,27 @@ Logged-in user:
 
 ### Create a Server
 
-As a logged in user, I want to be able to create an empty server.
-When I'm on the dashboard: I can create an empty server and access it.
-So that I can add a new server separate from my existing servers.
+* As a logged in user, I want to be able to create an empty server.
+  * When I'm on the dashboard: I can create an empty server and access it.
+    * So that I can add a new server separate from my existing servers.
 
 ### Viewing Servers
 
-As a logged in user, I want to be able to view the existing servers I have created followed by the servers of which I am a member.
-When I'm on the dashboard: I can arrange my servers freely.
-So that I can view all of my servers in an organized way.
+* As a logged in user, I want to be able to view the existing servers I have created followed by the servers of which I am a member.
+  * When I'm on the dashboard: I can arrange my servers freely.
+    * So that I can view all of my servers in an organized way.
 
-As a logged in user I want to be able to view a single server that I have created.
-When I'm on the dashboard: I can view the content of the server and it’s members.
-So that I can interact with the view channels, server members and the messages that have been posted.
+* As a logged in user I want to be able to view a single server that I have created.
+  * When I'm on the dashboard: I can view the content of the server and it’s members.
+    * So that I can interact with the view channels, server members and the messages that have been posted.
  
 ### Updating Servers
 
-As a logged in user, I want to be able to edit my servers by clicking an Edit button associated with the server.
-When I'm on a server’s  page: I can click an "Edit" button to make changes to the server.
-So that I can rename the server or change the server icon.
+* As a logged in user, I want to be able to edit my servers by clicking an Edit button associated with the server.
+  * When I'm on a server’s  page: I can click an "Edit" button to make changes to the server.
+    * So that I can rename the server or change the server icon.
 
 ### Deleting Servers
-As a logged in user, I want to be able to delete my servers by clicking a Delete button associated with the server.
-When I'm on the server's page: I can click "Delete" to permanently delete a server I have created.
-So that when I am finished hosting a server, I can remove it.
+* As a logged in user, I want to be able to delete my servers by clicking a Delete button associated with the server.
+  * When I'm on the server's page: I can click "Delete" to permanently delete a server I have created.
+    * So that when I am finished hosting a server, I can remove it.
