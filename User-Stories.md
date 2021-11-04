@@ -68,3 +68,26 @@ Logged-in user:
 * As a logged in user, I want to be able to delete my servers by clicking a Delete button associated with the server.
   * When I'm on the server's page: I can click "Delete" to permanently delete a server I have created.
     * So that when I am finished hosting a server, I can remove it.
+
+Channels
+Create a Channel
+As a logged in user, I want to be able to create an empty channel within a server.
+When I'm on the server page: I can create, name, and add an image to a new channel.
+So that I can create specialized channels for topics in my server.
+Viewing Channels
+As a logged in user, I want to be able to view channels of which I am a member.
+When I'm on the server page: I can view the channels from which I have been granted access..
+So that I can move between channels when I want to view them.
+
+As a logged in user, I want to be able to arrange channels that I have created.
+When I'm on the server page: I can arrange my channels by topic or title.
+So that I can identify channels with similar titles and topics.
+Updating Channels
+As a logged in user, I want to be able to edit my channels by clicking an Edit button associated with the channel.
+When I'm on the task(s) page: I can click "Edit" to make changes to channels that I oversee.
+So that I can change the titles and update images associated with that channel.
+Deleting Channels
+As a logged in user, I want to be able to delete my channels by clicking a Delete button associated with the channel.
+When I'm on the task(s) page: I can click "Delete" to permanently delete a channel I have created.
+So that when I realize I want to remove an old or unnecessary channel I can remove it.
+
