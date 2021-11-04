@@ -69,55 +69,55 @@ Logged-in user:
   * When I'm on the server's page: I can click "Delete" to permanently delete a server I have created.
     * So that when I am finished hosting a server, I can remove it.
 
-Channels
-Create a Channel
-As a logged in user, I want to be able to create an empty channel within a server.
-When I'm on the server page: I can create, name, and add an image to a new channel.
-So that I can create specialized channels for topics in my server.
-Viewing Channels
-As a logged in user, I want to be able to view channels of which I am a member.
-When I'm on the server page: I can view the channels from which I have been granted access..
-So that I can move between channels when I want to view them.
+## Channels
+### Create a Channel
+* As a logged in user, I want to be able to create an empty channel within a server.
+  * When I'm on the server page: I can create, name, and add an image to a new channel.
+    * So that I can create specialized channels for topics in my server.
+### Viewing Channels
+* As a logged in user, I want to be able to view channels of which I am a member.
+  * When I'm on the server page: I can view the channels from which I have been granted access..
+    * So that I can move between channels when I want to view them.
 
-As a logged in user, I want to be able to arrange channels that I have created.
-When I'm on the server page: I can arrange my channels by topic or title.
-So that I can identify channels with similar titles and topics.
-Updating Channels
-As a logged in user, I want to be able to edit my channels by clicking an Edit button associated with the channel.
-When I'm on the task(s) page: I can click "Edit" to make changes to channels that I oversee.
-So that I can change the titles and update images associated with that channel.
-Deleting Channels
-As a logged in user, I want to be able to delete my channels by clicking a Delete button associated with the channel.
-When I'm on the task(s) page: I can click "Delete" to permanently delete a channel I have created.
-So that when I realize I want to remove an old or unnecessary channel I can remove it.
+* As a logged in user, I want to be able to arrange channels that I have created.
+  * When I'm on the server page: I can arrange my channels by topic or title.
+    * So that I can identify channels with similar titles and topics.
+### Updating Channels
+* As a logged in user, I want to be able to edit my channels by clicking an Edit button associated with the channel.
+  * When I'm on the task(s) page: I can click "Edit" to make changes to channels that I oversee.
+    * So that I can change the titles and update images associated with that channel.
+### Deleting Channels
+* As a logged in user, I want to be able to delete my channels by clicking a Delete button associated with the channel.
+  * When I'm on the task(s) page: I can click "Delete" to permanently delete a channel I have created.
+    * So that when I realize I want to remove an old or unnecessary channel I can remove it.
 
-Live Chat
-Create a Chat
-As a logged in user, I want to be able to create new chats.
-When I'm on the server page: I can write, edit and submit chat messages.
-So that I can effectively communicate with other members.
+## Live Chat
+### Create a Chat
+* As a logged in user, I want to be able to create new chats.
+  * When I'm on the server page: I can write, edit and submit chat messages.
+    * So that I can effectively communicate with other members.
 
-As a logged in user, I want to be able to reply to messages posted by thor members.
-When I'm on the server page: I can write, edit and submit reply messages.
-So that I can effectively respond to posts by other members.
-Viewing Chat
-As a logged in user, I want to be able to view messages I have sent.
-When I'm on the server page: I can view messages I have sent.
-So that I can follow the current communications as they evolve.
+* As a logged in user, I want to be able to reply to messages posted by thor members.
+  * When I'm on the server page: I can write, edit and submit reply messages.
+    * So that I can effectively respond to posts by other members.
+### Viewing Chat
+* As a logged in user, I want to be able to view messages I have sent.
+  * When I'm on the server page: I can view messages I have sent.
+    * So that I can follow the current communications as they evolve.
 
-As a logged in user I want to be able to view messages that other members have created.
-When I'm on the server page: I can view the content of other member’s messages.
-So that I can view other people’s contributions to the common conversation.
+* As a logged in user I want to be able to view messages that other members have created.
+  * When I'm on the server page: I can view the content of other member’s messages.
+    * So that I can view other people’s contributions to the common conversation.
 
-As a logged in user I want to be able to view images and gifs that have been sent.
-When I'm on the server page: I can view images and gifs on the posted messages.
-So that I can expand the types of communication available.
-Updating Chat
-As a logged in user, I want to be able to edit my chat messages by clicking an Edit button associated with the message.
-When I'm on the server page: I can click "Edit" to make changes to messages that I have posted.
-So that I can fix any errors and update the content of the message.
-Deleting Chat
-As a logged in user, I want to be able to delete my messages by clicking a Delete button associated with the message.
-When I'm on the server page: I can click "Delete" to permanently delete a message I have created.
-So that when I realize I want to remove old, incorrect or unnecessary messages I can remove them.
+* As a logged in user I want to be able to view images and gifs that have been sent.
+  * When I'm on the server page: I can view images and gifs on the posted messages.
+    * So that I can expand the types of communication available.
+### Updating Chat
+* As a logged in user, I want to be able to edit my chat messages by clicking an Edit button associated with the message.
+  * When I'm on the server page: I can click "Edit" to make changes to messages that I have posted.
+    * So that I can fix any errors and update the content of the message.
+### Deleting Chat
+* As a logged in user, I want to be able to delete my messages by clicking a Delete button associated with the message.
+  * When I'm on the server page: I can click "Delete" to permanently delete a message I have created.
+    * So that when I realize I want to remove old, incorrect or unnecessary messages I can remove them.
 
