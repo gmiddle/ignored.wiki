@@ -26,8 +26,7 @@
 
 
 
-| private_servers   |              |             |
-|-------------------|--------------|-------------|
+## `private_servers`
 | column name       | data type    | details     |
 |-------------------|--------------|-------------|
 | id                | int          | primary key |
@@ -36,11 +35,10 @@
 | serverImg         | string       |             |
 | createdAt         | timestamp    |             |
 | updatedAt         | timestamp    |             |
-|                   |              |             |
 
 
-| channels          |              |             |
-|-------------------|--------------|-------------|
+
+## `channels`
 | column name       | data type    | details     |
 |-------------------|--------------|-------------|
 | id                | int          | primary key |
@@ -49,10 +47,10 @@
 | createdAt         | timestamp    |             |
 | updatedAt         | timestamp    |             |
 | serverId          | int          |             |
-|                   |              |             |
-|                   |              |             |
-| messages          |              |             |
-|-------------------|--------------|-------------|
+
+
+
+## `messages`
 | column name       | data type    | details     |
 |-------------------|--------------|-------------|
 | id                | int          | primary key |
@@ -61,10 +59,10 @@
 | updatedAt         | timestamp    |             |
 | channelId         | int          |             |
 | userId            | int          |             |
-|                   |              |             |
-|                   |              |             |
-| friendships       |              |             |
-|-------------------|--------------|-------------|
+
+
+
+## `friendships`
 | column name       | data type    | details     |
 |-------------------|--------------|-------------|
 | id                | int          | primary key |
@@ -74,11 +72,10 @@
 | updatedAt         | timestamp    |             |
 | userId            | int          |             |
 | followerId        | int          |             |
-|                   |              |             |
-|                   |              |             |
-|                   |              |             |
-| private_channels  |              |             |
-|-------------------|--------------|-------------|
+
+
+
+## `private_channels` 
 | column name       | data type    | details     |
 |-------------------|--------------|-------------|
 | id                | int          | primary key |
@@ -87,10 +84,10 @@
 | createdAt         | timestamp    |             |
 | updatedAt         | timestamp    |             |
 | serverId          | int          |             |
-|                   |              |             |
-|                   |              |             |
-| private_messages  |              |             |
-|-------------------|--------------|-------------|
+
+
+
+## `private_messages` 
 | column name       | data type    | details     |
 |-------------------|--------------|-------------|
 | id                | int          | primary key |
