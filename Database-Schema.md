@@ -13,8 +13,7 @@
 | privateServerList | string       |             |
 
 
-| servers           |              |             |
-|-------------------|--------------|-------------|
+## `servers`
 | column name       | data type    | details     |
 |-------------------|--------------|-------------|
 | id                | int          | primary key |
