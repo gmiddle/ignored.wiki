@@ -121,3 +121,29 @@ Logged-in user:
   * When I'm on the server page: I can click "Delete" to permanently delete a message I have created.
     * So that when I realize I want to remove old, incorrect or unnecessary messages I can remove them.
 
+## Direct Messages
+### Create a Direct Message
+* As a logged in user, I want to be able to create a direct message.
+  * When I'm on the direct message page: I can write, edit and submit a direct message.
+    * So that I can effectively create a private chat  to message only with friends of my choosing.
+### Viewing Direct Message
+* As a logged in user, I want to be able to view all direct messages that I have created.
+  * When I'm on the direct message page: I can view all direct messages I have created.
+    * So that I can choose who I would like to message privately.
+* As a logged in user I want to be able to view a single direct message that I have created.
+  * When I'm on the direct messages page: I can view the content of the direct message and associated messages.
+    * So that I can message privately with the friend(s) of my choosing.
+
+### Updating Direct Message
+* As a logged in user, I want to be able to edit my messages by clicking an Edit button associated with the message.
+  * When I'm on the direct messages page: I can click "Edit" to make changes to messages that I have posted.
+    * So that I can fix any errors and update details.
+### Deleting Direct Message
+* As a logged in user, I want to be able to delete my direct messages by clicking a Delete button associated with the message.
+  * When I'm on the direct messages page: I can click "Delete" to permanently delete a message I have sent.
+    * So that when I realize I want to remove old or unnecessary messages I can remove it.
+## Search
+* As a logged in user, I want to be able to search for a specified message or post.
+  * When I'm on the direct messages page or a channel page: I can input individual words or phrases to find relevant or matching messages.
+    * So that I can filter large groups of messages or locate messages that I am looking for.
+
