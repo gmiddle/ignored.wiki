@@ -1,4 +1,4 @@
-![Database Schema](https://i.imgur.com/8bmGHXo)
+[https://i.imgur.com/is5LyHU.png](Database Schema)
 
 
 
