@@ -1,4 +1,4 @@
-![Database Schema](https://i.imgur.com/is5LyHU.png)
+![Database Schema](https://res.cloudinary.com/dxo7djnid/image/upload/v1636158242/ignored/ignored_project_db_schema_be4jy7.png)
 
 
 
