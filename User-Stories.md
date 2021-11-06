@@ -1,7 +1,3 @@
-Logged-in user:
---------------------------------------------------------
-# User Stories
-
 ## Users
 
 ### Sign Up
@@ -40,6 +36,7 @@ Logged-in user:
     * I can log out of my account and be redirected to a page displaying the home page.
       * So that I can easily log out to keep my information secure.
 
+
 ## Servers
 
 ### Create a Server
@@ -69,6 +66,7 @@ Logged-in user:
   * When I'm on the server's page: I can click "Delete" to permanently delete a server I have created.
     * So that when I am finished hosting a server, I can remove it.
 
+
 ## Channels
 ### Create a Channel
 * As a logged in user, I want to be able to create an empty channel within a server.
@@ -90,6 +88,7 @@ Logged-in user:
 * As a logged in user, I want to be able to delete my channels by clicking a Delete button associated with the channel.
   * When I'm on the task(s) page: I can click "Delete" to permanently delete a channel I have created.
     * So that when I realize I want to remove an old or unnecessary channel I can remove it.
+
 
 ## Live Chat
 ### Create a Chat
@@ -120,6 +119,7 @@ Logged-in user:
 * As a logged in user, I want to be able to delete my messages by clicking a Delete button associated with the message.
   * When I'm on the server page: I can click "Delete" to permanently delete a message I have created.
     * So that when I realize I want to remove old, incorrect or unnecessary messages I can remove them.
+
 
 ## Direct Messages
 ### Create a Direct Message
