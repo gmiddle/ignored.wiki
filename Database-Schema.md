@@ -4,17 +4,17 @@
 
 ## `users`
 
-| column name       | data type    | details     |
-|-------------------|--------------|-------------|
-| id                | int          | primary key |
-| email             | string(256)  | Not Null    |
-| hashedPassword    | string       |             |
-| username          | string(30)   | Not Null    |
-| profilePic        | string       |             |
-| createdAt         | timestamp    |             |
-| updatedAt         | timestamp    |             |
-| serverList        | string       | foreign Key |
-| privateServerList | string       | foreign key |
+| column name       | data type    | details      |
+|-------------------|--------------|--------------|
+| id                | int          | primary key  |
+| email             | string(256)  | Not Null     |
+| hashedPassword    | string       |              |
+| username          | string(30)   | Not Null     |
+| profilePic        | string       |              |
+| createdAt         | timestamp    |              |
+| updatedAt         | timestamp    |              |
+| serverList        | string       | relationship |
+| privateServerList | string       | relationship |
 
 * ServerList references Servers table(id)
 * PrivateServersList references Private_Servers table(Id)
