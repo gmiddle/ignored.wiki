@@ -13,11 +13,10 @@
 | profilePic        | string       |              |
 | createdAt         | timestamp    |              |
 | updatedAt         | timestamp    |              |
-| serverList        | string       | relationship |
-| privateServerList | string       | relationship |
+| privateServerId   | int          | relationship |
 
-* ServerList references Servers table(id)
-* PrivateServersList references Private_Servers table(Id)
+* privateServerId references private_servers table(Id)
+
 
 ## `servers`
 | column name       | data type    | details     |
@@ -29,9 +28,10 @@
 | serverInviteKey   | string       | Not Null    |
 | createdAt         | timestamp    |             |
 | updatedAt         | timestamp    |             |
+| ownerId           | int          | FK Not Null |
 
-* Id references Channels table(ServerId)
-* Id references Users table(ServerList)
+* Id references channels table(serverId)
+* Id references Users table(users.id)
 
 ## `private_servers`
 | column name       | data type    | details     |
